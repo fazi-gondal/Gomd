@@ -26,7 +26,7 @@ var (
 // view makes the window's interface. It runs once, as the window opens.
 func (a *app) view() {
 	ui.Column().Style(page).Children(func() {
-		ui.Text("Gomd").Style(title)
+		ui.Text("ZenMark").Style(title)
 		ui.TextInput(a.name).Placeholder("Your name").Label("Name").Style(s.Width(240))
 		ui.Text(func() string {
 			if n := a.name.Get(); n != "" {
@@ -46,7 +46,7 @@ func main() {
 	a := newApp()
 	mygo.App.WhenReady(func() {
 		mygo.NewWindow(mygo.WindowOptions{
-			Title:     "Gomd",
+			Title:     "ZenMark",
 			Width:     480,
 			Height:    360,
 			MinWidth:  320,

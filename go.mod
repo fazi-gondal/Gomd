@@ -1,4 +1,4 @@
-module gomd
+module zenmark
 
 go 1.27.3
 

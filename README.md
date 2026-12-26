@@ -1,1 +1,1 @@
-**GOMD mygo native ui base markdown editor**
+**zenmark mygo native ui base markdown editor**
